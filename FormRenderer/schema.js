@@ -1,0 +1,52 @@
+export const formSchema = [
+	{
+		type: 'text',
+		name: 'given_name',
+		label: 'Имя',
+		placeholder: 'Имя',
+		required: true,
+		readonly: false,
+	},
+	{
+		type: 'text',
+		name: 'family_name',
+		label: 'Фамилия',
+		placeholder: 'Введите фамилию',
+		required: true,
+		readonly: false,
+	},
+	{
+		type: 'text',
+		name: 'middle_name',
+		label: 'Отчество',
+		placeholder: 'Введите отчество',
+		required: true,
+		readonly: false,
+	},
+	{
+		type: 'email',
+		name: 'email',
+		label: 'Email',
+		placeholder: 'example@mail.com',
+		required: true,
+	},
+	{
+		type: 'textarea',
+		name: 'bio',
+		label: 'О себе',
+		rows: 4,
+		placeholder: 'Напишите пару слов...',
+	},
+	{
+		type: 'select',
+		name: 'country',
+		label: 'Страна',
+		required: true,
+		options: [
+			{ value: '', label: '-- выберите --', disabled: true, selected: true },
+			{ value: 'ru', label: 'Россия' },
+			{ value: 'de', label: 'Германия' },
+			{ value: 'USA', label: 'США' },
+		],
+	},
+];

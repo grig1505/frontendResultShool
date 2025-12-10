@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чтение объекта из файла</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" type="module"></script>
+</head>
+<body>
+    <div class="main-navigation">
+            <a class="main-navigation__button-item" href="#">Text1</a> 
+            <a class="main-navigation__button-item" href="#">Text2</a> 
+            <a class="main-navigation__button-item" href="#">Text3</a> 
+    </div>
+    <div id="tasks">
+        <div class="tasks__wrapper">
+          <form class="create-task-block">
+            <input
+              name="taskName"
+              class="create-task-block__input default-text-input"
+              type="text"
+              placeholder="Создайте новую задачу"
+              value="Text"
+            >
+            <button
+              type="submit"
+              class="create-task-block__button default-button"
+            >
+              Создать
+            </button>
+            <div><span class="error-message-block"></span></div>
+          </form>
+          <div class="error-message-block"></div>
+          <br>
+          <div class="error-message-block2"></div>
+          <div class="tasks-list"></div>
+        </div>
+      </div>
+
+
+
+
+</body>
+</html>

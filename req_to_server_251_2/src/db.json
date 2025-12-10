@@ -1,0 +1,24 @@
+{
+  "todos": [
+    {
+      "id": "3",
+      "title": "Дело 2",
+      "completed": false
+    },
+    {
+      "id": "4",
+      "title": "Дело 1",
+      "completed": false
+    },
+    {
+      "id": "5",
+      "title": "Learn SvelteKit",
+      "completed": false
+    },
+    {
+      "id": "861e",
+      "title": "Дело 1",
+      "completed": false
+    }
+  ]
+}
